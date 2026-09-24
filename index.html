@@ -35,7 +35,8 @@
   "@type": "Person",
   "name": "Qaim Mohammad Khurshid",
   "alternateName": "Caviera",
-  "jobTitle": "Full-Stack Engineer",
+  "jobTitle": "Software Engineer",
+  "worksFor": { "@type": "Organization", "name": "Global AI Certification Council (GAICC)" },
   "url": "https://caviera-portfolio.vercel.app/",
   "email": "mailto:khurshidqaim@gmail.com",
   "sameAs": ["https://github.com/QaimMohammad"]
@@ -994,6 +995,17 @@ section { padding: 140px 0; position: relative; }
   gap: 18px;
 }
 
+.project-cta-locked,
+.project-cta-locked:hover {
+  color: var(--text-3);
+  border-color: var(--line);
+  background: var(--surface);
+  gap: 10px;
+  cursor: not-allowed;
+}
+.project-cta-locked svg { color: var(--text-3); }
+.project-cta-locked svg rect { fill: currentColor; }
+
 .project-actions {
   display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
 }
@@ -1702,6 +1714,28 @@ a { color: inherit; }
       <circle cx="8" cy="8" r="2" fill="currentColor"/>
       <path d="M11.5 4.5 A5 5 0 1 0 11.5 11.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
     </symbol>
+    <symbol id="t-python" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M8 2 H5.5 A1.5 1.5 0 0 0 4 3.5 V6 H9 M4 6 H3 A1.5 1.5 0 0 0 1.5 7.5 V9 A1.5 1.5 0 0 0 3 10.5 H4.5 V9 A1.5 1.5 0 0 1 6 7.5 H10 A1.5 1.5 0 0 0 11.5 6 V3.5 A1.5 1.5 0 0 0 10 2 Z"/>
+        <path d="M8 14 H10.5 A1.5 1.5 0 0 0 12 12.5 V10 H7 M12 10 H13 A1.5 1.5 0 0 0 14.5 8.5 V7 A1.5 1.5 0 0 0 13 5.5 H11.5"/>
+      </g>
+      <circle cx="6" cy="4" r="0.8" fill="currentColor"/><circle cx="10" cy="12" r="0.8" fill="currentColor"/>
+    </symbol>
+    <symbol id="t-lens" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.3">
+        <circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="2.5"/>
+        <path d="M8 2 L10.2 5.6 M14 8 L10.4 9.2 M5.2 13.2 L6.8 10.2" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <symbol id="t-bolt" viewBox="0 0 16 16">
+      <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <path d="M8.8 3.5 L5.5 8.8 H8 L7.2 12.5 L10.5 7.2 H8 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="t-check" viewBox="0 0 16 16">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1.5" y="2.5" width="13" height="11" rx="1.5"/><path d="M1.5 5.5 H14.5"/><path d="M5 10 L7 11.8 L11 7.8"/>
+      </g>
+    </symbol>
     <symbol id="t-stripe" viewBox="0 0 16 16">
       <rect x="1" y="1" width="14" height="14" rx="2" fill="currentColor"/>
       <text x="8" y="11.6" font-family="Archivo, sans-serif" font-size="9" font-weight="800" text-anchor="middle" fill="#0B0B0D">S</text>
@@ -1821,16 +1855,16 @@ a { color: inherit; }
     <div class="about-grid reveal">
       <div class="about-copy">
         <p class="about-lead">
-          I'm Qaim. Twenty, CS sophomore, and I've been writing production code since I was sixteen. That's 2+ years of shipping actual things. Not tutorial follow-alongs, not bootcamp clones. Real apps with real users, uptime requirements, and bug reports at 1 AM.
+          I'm Qaim. Twenty-one, in the third year of a CS degree, and I've been writing code since I was sixteen. The last two-plus years have gone into shipping actual things. Not tutorial follow-alongs, not bootcamp clones. Real apps with real users, uptime requirements, and bug reports at 1 AM.
         </p>
         <p>
           I like owning the full stack because that's where I learned, and because handoffs between three contractors are where most projects quietly die. One person who understands your schema, your API, and your UI will ship faster than a team that has to sync on Slack.
         </p>
         <p>
-          These days I also work as a full-stack developer intern at Developer Hub Corporation, shipping production features — React storefronts, Express APIs, role-restricted admin panels — inside a professional engineering team.
+          Right now I'm a software engineer at GAICC, the Global AI Certification Council, working remotely on their certification platform, public websites and internal tools: checkout and enrolment on the learning platform, the company's documentation portal, the certification body's public site and credential register, and the summit site below. Before that I was a full-stack developer intern at Developer Hub Corporation.
         </p>
         <p>
-          Most of what I build is under NDA, which is why you're only seeing six projects below. The work is real, the clients are real, and if you want references I can get you introductions.
+          Most of what I build is under NDA, which is why you're only seeing eight projects below. The work is real, the clients are real, and if you want references I can get you introductions.
         </p>
         <p class="about-kicker">
           Work with me if you want someone who'll finish the thing, reply within a day, and tell you when an idea won't work <em>before</em> you pay for it.
@@ -1858,7 +1892,7 @@ a { color: inherit; }
         <div class="fact-card">
           <span class="fc-label">Studying</span>
           <span class="fc-value">B.S. Computer Science</span>
-          <span class="fc-meta">FAST NUCES · 2024 – 2028</span>
+          <span class="fc-meta">FAST NUCES · Year 3 · 2024 – 2028</span>
         </div>
         <div class="fact-card">
           <span class="fc-label">Core stack</span>
@@ -1886,7 +1920,7 @@ a { color: inherit; }
     <div class="sec-head">
       <span class="sec-num">§ 01</span>
       <h2 class="sec-title">Live deployments<span class="italic">, real builds.</span></h2>
-      <div class="sec-meta">6 projects<br>live &amp; upcoming</div>
+      <div class="sec-meta">8 projects<br>live &amp; in build</div>
     </div>
 
     <!-- Project 1 -->
@@ -1948,7 +1982,8 @@ a { color: inherit; }
             <li>Authentication runs on Clerk with satellite SSO — members sign in once on the main GAICC site and stay logged in across the hub subdomain.</li>
             <li>Stripe powers course and membership checkout; paid orders auto-generate PDF invoices (react-pdf / pdf-lib) and sync to Xero for accounting.</li>
             <li>Timed mock exams are graded server-side; a pass issues a QR-verifiable certificate, emailed via Resend and generated off a BullMQ + Redis job queue.</li>
-            <li>Work happens in a shared repo — short-lived branches → PR into staging → review → promote to production. I've contributed features like the global learner leaderboard.</li>
+            <li>Work happens in a shared repo — short-lived branches → PR into staging → review → promote to production.</li>
+            <li>My side is mostly buying and enrolment: Stripe checkout for single courses, bundles and instructor-led classes, guest checkout, tiered pricing, class scheduling, and the rules that decide what a customer can access after paying. Also the global leaderboard, member-submitted exam tips with admin review, and community discussions.</li>
           </ul>
         </details>
       </div>
@@ -1957,11 +1992,141 @@ a { color: inherit; }
     <!-- Project 2 -->
     <div class="project reverse reveal">
       <div class="project-visual">
+        <span class="marker"><span class="live-dot"></span> LIVE · aigovsummit.gaicc.org</span>
+        <img src="previews/summit.webp" alt="GAICC AI Governance Summit homepage, Melbourne skyline behind the headline Governing the AI Future" width="1440" height="900" loading="lazy">
+      </div>
+      <div class="project-info">
+        <span class="project-tag">§ 01.02 / GAICC · Event site + ticketing</span>
+        <h3>AI Governance Summit <em>· event site with live ticket sales</em></h3>
+        <p class="project-desc">
+          The site for GAICC's 2027 AI governance summit in Melbourne: the programme, the venue, three ticket passes and six partner packages, one page each. Tickets sell through Stripe, and speaker proposals, partnership enquiries and volunteer sign-ups land straight in the company's admin panel. No framework; I wrote the build, the payment functions and the test suites.
+        </p>
+        <div class="project-stats">
+          <div class="cell">
+            <div class="v">14</div>
+            <div class="l">Pages from one sitemap</div>
+          </div>
+          <div class="cell">
+            <div class="v">29</div>
+            <div class="l">Screen sizes tested</div>
+          </div>
+          <div class="cell">
+            <div class="v">0</div>
+            <div class="l">Front-end frameworks</div>
+          </div>
+        </div>
+        <div class="project-actions">
+          <a class="project-cta" href="https://aigovsummit.gaicc.org" target="_blank" rel="noopener" data-hover>
+            Open Project <span>→</span>
+          </a>
+          <span class="project-source project-source-private">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Private company repo
+          </span>
+        </div>
+        <div class="project-credentials">
+          <span class="cred-label">Built with</span>
+          <div class="tech-stack">
+            <span class="tech-pill"><svg><use href="#t-html"/></svg>HTML</span>
+            <span class="tech-pill"><svg><use href="#t-css"/></svg>CSS</span>
+            <span class="tech-pill"><svg><use href="#t-js"/></svg>Vanilla JS</span>
+            <span class="tech-pill"><svg><use href="#t-python"/></svg>Python build</span>
+            <span class="tech-pill"><svg><use href="#t-node"/></svg>Node functions</span>
+            <span class="tech-pill"><svg><use href="#t-stripe"/></svg>Stripe</span>
+            <span class="tech-pill"><svg><use href="#t-vercel"/></svg>Vercel</span>
+            <span class="tech-pill"><svg><use href="#t-check"/></svg>Playwright</span>
+          </div>
+        </div>
+        <details class="eng-notes">
+          <summary>
+            <span class="en-icon" aria-hidden="true">⚙</span>
+            <span class="en-label">Engineering notes</span>
+            <span class="en-toggle">+</span>
+          </summary>
+          <ul>
+            <li>A Python build assembles every page from shared partials, bundles each page's CSS into a content-hashed file served with a one-year immutable cache, and fails the build if copy breaks the house style rules.</li>
+            <li>One sitemap file drives the dropdown nav, the mobile menu, the footer, the page-to-page pager and the ticket bar. The build refuses any page that isn't in it, so a page can't go live unlinked.</li>
+            <li>Checkout runs on Vercel functions and Stripe Checkout. The price is looked up on the server, so the browser picks a pass and a quantity but never an amount. A webhook confirms each sale and emails the buyer; a daily cron reconciles Stripe against the records, catching refunds and any sale the webhook missed.</li>
+            <li>All forms post to one endpoint with a shared schema, rate limiting and a honeypot. A submission reaches the admin panel whatever the CRM does, and a CRM failure can't surface as an error to the person submitting.</li>
+            <li>Playwright suites I wrote for it: 29 real device sizes from a 280px phone to 4K with every menu and popup opened, text-collision checks at 16 widths, keyboard-only navigation, and a contrast audit that measures rendered pixels rather than CSS values.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project reveal">
+      <div class="project-visual">
+        <span class="marker"><span class="live-dot soon"></span> IN DEVELOPMENT · Private beta</span>
+        <img src="previews/estate.webp" alt="Estate Editor before-and-after gallery: an overcast street given a blue sky, and a nursery with the window view pulled back" width="1440" height="900" loading="lazy">
+      </div>
+      <div class="project-info">
+        <span class="project-tag">§ 01.03 / Freelance · Imaging SaaS</span>
+        <h3>Estate Editor <em>· photo editing machine for real estate</em></h3>
+        <p class="project-desc">
+          Photographers upload a shoot and get finished listing photos back in minutes. A standard pass fixes exposure, colour, leaning walls and lens bulge with no AI in it at all, tuned to match the client's own hand edits. About fifty AI edits sit on top as toggles: replace the sky, pull the view back into a blown-out window, change the season, turn the lights on, clear the clutter. Built for a Massachusetts real-estate photographer.
+        </p>
+        <div class="project-stats">
+          <div class="cell">
+            <div class="v">650<span class="u">+</span></div>
+            <div class="l">Automated tests</div>
+          </div>
+          <div class="cell">
+            <div class="v">~50</div>
+            <div class="l">AI edits, one toggle each</div>
+          </div>
+          <div class="cell">
+            <div class="v">$0.49</div>
+            <div class="l">Per photo, no subscription</div>
+          </div>
+        </div>
+        <div class="project-actions">
+          <span class="project-cta project-cta-locked" role="link" aria-disabled="true" title="Not public yet. The site is still in development.">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Open Project
+          </span>
+          <span class="project-source project-source-private">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Private client repo
+          </span>
+        </div>
+        <div class="project-credentials">
+          <span class="cred-label">Built with</span>
+          <div class="tech-stack">
+            <span class="tech-pill"><svg><use href="#t-python"/></svg>Python</span>
+            <span class="tech-pill"><svg><use href="#t-lens"/></svg>OpenCV</span>
+            <span class="tech-pill"><svg><use href="#t-bolt"/></svg>FastAPI</span>
+            <span class="tech-pill"><svg><use href="#t-db"/></svg>PostgreSQL</span>
+            <span class="tech-pill"><svg><use href="#t-next"/></svg>Next.js</span>
+            <span class="tech-pill"><svg><use href="#t-ts"/></svg>TypeScript</span>
+            <span class="tech-pill"><svg><use href="#t-stripe"/></svg>Stripe</span>
+          </div>
+        </div>
+        <details class="eng-notes">
+          <summary>
+            <span class="en-icon" aria-hidden="true">⚙</span>
+            <span class="en-label">Engineering notes</span>
+            <span class="en-toggle">+</span>
+          </summary>
+          <ul>
+            <li>The standard pass is Python and OpenCV: exposure, colour and white balance, verticals straightened from detected vanishing lines, lens bulge removed, and ceilings, floors and lawns lifted using a SegFormer segmentation model to find them. Every default was fitted to the client's own Camera Raw edits.</li>
+            <li>AI edits are masked. Segmentation decides where an edit is allowed to land and the result is composited back only there, so a sky swap never repaints the house. Tests check that a targeted edit leaves the rest of the photo untouched.</li>
+            <li>Bracketed exposures grouped at upload merge into one HDR frame and bill as one photo. Previews are watermarked; paying releases the full-resolution files, and a render that fails is never billed.</li>
+            <li>FastAPI on PostgreSQL with accounts and roles, uploads that go straight to object storage, and a job queue so a slow render never holds up a request. Stripe checkout handles per-photo pricing, trade rates for editors and firms, and promo codes.</li>
+            <li>Renders run on autoscaling Modal workers; the API and the web app run on Fly.io. Over 650 automated tests cover the image pipeline and the API.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project reverse reveal">
+      <div class="project-visual">
         <span class="marker"><span class="live-dot soon"></span> LAUNCHING SOON · barmocks.com</span>
         <img src="previews/barmock.webp" alt="Bar Mock landing page with a sample bar-exam mock question" width="1440" height="762" loading="lazy">
       </div>
       <div class="project-info">
-        <span class="project-tag">§ 01.02 / Upcoming · EdTech</span>
+        <span class="project-tag">§ 01.04 / Upcoming · EdTech</span>
         <h3>Bar Mock <em>· timed practice for the bar exam</em></h3>
         <p class="project-desc">
           An upcoming quiz website for the bar exams. Candidates take full-length, timed mock tests, get scored section by section, and review every question with the correct answer explained — so they know exactly where they stand before exam day.
@@ -2018,14 +2183,14 @@ a { color: inherit; }
       </div>
     </div>
 
-    <!-- Project 3 -->
+    <!-- Project 5 -->
     <div class="project reveal">
       <div class="project-visual">
         <span class="marker"><span class="live-dot"></span> LIVE · nexus-pearl-nu.vercel.app</span>
         <img src="previews/nexus.webp" alt="Nexus investor dashboard screenshot" width="1600" height="1000" loading="lazy">
       </div>
       <div class="project-info">
-        <span class="project-tag">§ 01.03 / Full-Stack Platform</span>
+        <span class="project-tag">§ 01.05 / Full-Stack Platform</span>
         <h3>Nexus <em>· investor &amp; entrepreneur collaboration</em></h3>
         <p class="project-desc">
           A full-stack platform connecting investors and entrepreneurs: JWT auth with role-based dashboards, meeting scheduling with conflict detection, peer-to-peer video &amp; voice calls, a document chamber with e-signatures, and a mock payment wallet — all real-time over Socket.IO.
@@ -2083,14 +2248,14 @@ a { color: inherit; }
       </div>
     </div>
 
-    <!-- Project 4 -->
+    <!-- Project 6 -->
     <div class="project reverse reveal">
       <div class="project-visual">
         <span class="marker"><span class="live-dot"></span> LIVE · polygazeio.vercel.app</span>
         <img src="previews/polywatch.webp" alt="PolyWatch dashboard screenshot" width="1163" height="562" loading="lazy">
       </div>
       <div class="project-info">
-        <span class="project-tag">§ 01.04 / Real-Time Dashboard</span>
+        <span class="project-tag">§ 01.06 / Real-Time Dashboard</span>
         <h3>PolyWatch <em>· live prediction markets feed</em></h3>
         <p class="project-desc">
           Streams prediction market data from Polymarket's public API with sub-5s latency. Users filter by category, bookmark markets, and set price-cross alerts that fire via a daily worker. Redis absorbs 90%+ of the API calls; the free tier survives.
@@ -2147,14 +2312,14 @@ a { color: inherit; }
       </div>
     </div>
 
-    <!-- Project 5 -->
+    <!-- Project 7 -->
     <div class="project reveal">
       <div class="project-visual">
         <span class="marker"><span class="live-dot"></span> LIVE · exam-prep-platform-sandy.vercel.app</span>
         <img src="previews/examprep.webp" alt="ExamPrep login screen" width="981" height="727" loading="lazy">
       </div>
       <div class="project-info">
-        <span class="project-tag">§ 01.05 / Education Platform</span>
+        <span class="project-tag">§ 01.07 / Education Platform</span>
         <h3>ExamPrep <em>· curriculum that unlocks by day</em></h3>
         <p class="project-desc">
           A full study platform where students get a fresh set of lessons each day. Admin panel manages content and users, progress tracking per student, encrypted auth. Built and deployed solo. Database, backend, frontend, infra.
@@ -2209,14 +2374,14 @@ a { color: inherit; }
       </div>
     </div>
 
-    <!-- Project 6 -->
+    <!-- Project 8 -->
     <div class="project reverse reveal">
       <div class="project-visual">
         <span class="marker"><span class="live-dot"></span> LIVE · alhamdgranitemarble.com</span>
         <img src="previews/alhamd.webp" alt="Al-Hamd Granite & Marble homepage" width="1656" height="881" loading="lazy">
       </div>
       <div class="project-info">
-        <span class="project-tag">§ 01.06 / B2B Business Site</span>
+        <span class="project-tag">§ 01.08 / B2B Business Site</span>
         <h3>Al-Hamd Granite <em>· generating real leads, in production.</em></h3>
         <p class="project-desc">
           A production B2B site for a marble supplier. Customers browse product categories and send pre-filled WhatsApp inquiries with one tap. SEO-ranked, Google Maps integrated, currently generating real sales leads each month.
@@ -2711,7 +2876,7 @@ a { color: inherit; }
   // ---------- Ticker content ----------
   const tickerItems = [
     { label: 'Status', value: 'Accepting projects' },
-    { label: 'Currently', value: 'Full-Stack Intern @ Developer Hub' },
+    { label: 'Currently', value: 'Software Engineer @ GAICC' },
     { label: 'Delivered', value: '15+ shipped · most under NDA' },
     { label: 'Experience', value: '2+ yrs shipping production code' },
     { label: 'Primary', value: 'Email · khurshidqaim@gmail.com' },
